@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- External CSS Linking -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    /* Internal CSS */
+    *{
+        background-color: black;
+        color:white;
+    }
+
+    #one{
+        background-color: red;
+    }
+
+    .classel{
+        width: 250px;
+        height: 250px;
+        background-color: green;
+    }
+
+    .para{
+        font-size: 30px;
+    }
+
+    .box{
+        border: 2px solid white;
+        /* padding sppace from inside */
+        /* padding: 30px; */
+
+        /* topbottom leftright */
+        /* padding: 30px 100px; */
+
+        /* clockwise : top right bottom left*/
+        padding: 100px 0px 0px 100px;
+
+        /* margin space from outside */
+        margin: 30px;
+
+    }
+
+
+</style>
+<body>
+    <!-- 
+        Type of CSS
+        1. Inline CSS : Here we write code within the HTML tag.
+        2. Internal CSS : Here we code in our html file itself.
+        3. External CSS : We have to connect the external file for styling.
+    -->
+
+    <!-- Internal CSS -->
+    <!-- <h1 style="background-color: yellow;">Hello Everyone</h1> -->
+
+    <!-- 
+        Type of Selectors : 4 types : id , class , tag , universal
+
+        universal is denoted by * : Overall body
+        id is denoted by # : for unique styling
+        class is denoted by .(dot) : for multiple times use.
+        tag is denoted by tagname itself : to update a tag
+    -->
+
+    <p id="one">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Id fugit sunt exercitationem ullam illum consequatur quae autem architecto, suscipit delectus obcaecati dolores consectetur voluptate eligendi, atque maxime consequuntur quod, officiis in ipsam possimus aliquam itaque. Eos, numquam nihil, itaque soluta libero quaerat eligendi laudantium nostrum eveniet, ducimus repudiandae iure similique a id provident dolor maiores perferendis. A, dolor. Voluptate repellendus, velit incidunt accusamus perspiciatis non ex voluptatum nostrum nemo facere in vero ratione deleniti beatae, voluptatibus ullam fugit provident nisi quibusdam ipsam. Ratione illo nisi soluta sapiente voluptate alias non, ipsum a blanditiis suscipit nihil explicabo iusto ad esse deserunt debitis rem excepturi exercitationem nam delectus illum recusandae. Saepe tempore, veritatis pariatur esse nihil iste doloremque voluptates fugit veniam commodi qui! Fuga ducimus dolores et accusantium quia quidem exercitationem, itaque alias, modi quod, officiis odit voluptates tenetur perferendis error ut aliquam! Eaque mollitia itaque ea illo, et rerum magnam dolorum natus possimus. Similique perferendis obcaecati non odio provident, tenetur, cupiditate alias laborum ab, natus laudantium. Porro sint eligendi ratione tempore quod, voluptatum illum cumque accusamus veniam ab incidunt fugit deserunt ullam et eos sequi officiis, vero dolore laudantium, odio odit. Eum eaque modi iusto non totam aliquam libero optio quos.
+    </p>
+
+    <div class="classel">
+
+    </div>
+
+    <p class="para">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Expedita odio fuga omnis fugit facilis consequuntur harum perferendis quos eveniet provident voluptatibus, quasi amet nihil, suscipit impedit mollitia quas, cumque officiis! Ab ullam officiis laboriosam tempore fugit aspernatur, voluptate corporis neque voluptas rem praesentium nisi reiciendis ipsum excepturi perferendis sapiente quae nobis incidunt sequi eligendi quasi? Blanditiis natus fugiat culpa maiores quae quis qui voluptatem, nostrum, enim temporibus esse officia, nobis ipsum nisi. Repellendus itaque adipisci qui praesentium architecto dolore. Laborum perspiciatis, beatae a accusamus aspernatur, autem eos illum voluptas repellendus nulla dolorem tempora sequi natus id. Dolores quis nisi fugit rerum ratione voluptates minus obcaecati deleniti beatae, nostrum odit ullam quod earum consequatur eum laboriosam dolorum corrupti! Incidunt, voluptate. Illo rem ut quo dolores quam laboriosam, totam doloremque ex magnam id similique vel hic consequatur quod, sequi est maiores minus, iste minima quibusdam rerum dolorem. Quod architecto doloribus tempore expedita error aliquam adipisci, ad itaque accusantium saepe, laboriosam temporibus cum sed? Ab quis voluptatibus rem vitae, ex nulla tempora voluptates dolores incidunt, provident aut repellendus distinctio, nobis eum recusandae delectus eos ducimus. Nisi amet vitae, deserunt veniam id facere distinctio impedit consequatur ad, sunt mollitia nulla itaque, atque nam esse aspernatur corrupti harum veritatis! Laborum aut harum facilis dolorem eos accusantium eligendi dolorum, ducimus maiores doloribus animi officia! Quae iusto sapiente dolor sit nesciunt. Ipsam, blanditiis? Non nam enim voluptate, iusto consectetur sapiente alias quasi, cumque doloremque vitae impedit beatae. Voluptas aspernatur iste veritatis dolore itaque quidem, eius consequatur possimus voluptatem blanditiis modi sed neque illum laborum eveniet animi ea! Dolorem accusantium minus debitis voluptas, porro eius nemo facere, consequatur nesciunt voluptate recusandae quos esse. Animi officia ipsum repellendus maxime vitae deleniti dolor iste consequuntur autem voluptatem, quia repellat esse quos. Voluptas dolores recusandae ipsa sed magni, asperiores ex ullam!
+    </p>
+
+    <!-- 
+        What is Box Model?
+        --------------------------------
+        |          Margin              |
+        |   ---------BORDER----------  |
+        |   |       Padding         |  |
+        |   |   ------------------  |  | 
+        |   |   |                |  |  |
+        |   |   |                |  |  |
+        |   |   |   Content      |  |  |
+        |   |   |                |  |  |
+        |   |   |                |  |  |
+        |   |   -----------------   |  |
+        |   |                       |  |
+        |   -------------------------  |
+        |                              |
+        --------------------------------
+    -->
+
+    <div class="box">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Temporibus quis architecto aliquam tenetur qui reiciendis sit deserunt sunt itaque ipsam enim sequi maxime adipisci veritatis repellat vitae blanditiis culpa et, corrupti similique hic dolorum! Aliquid odio commodi amet dignissimos animi, et iusto. Alias omnis aliquid voluptatum sit pariatur quis maiores nihil, dolores id quae numquam unde nobis quia quasi laboriosam? Magni doloremque cum asperiores illum obcaecati odio reiciendis est saepe reprehenderit, laborum exercitationem hic, deserunt possimus repellat blanditiis. Omnis pariatur cumque officia numquam. Quo odio quaerat magnam, atque recusandae sunt omnis dolorem ipsum accusantium doloribus officiis quas optio tenetur facilis?
+    </div>
+
+</body>
+</html>
